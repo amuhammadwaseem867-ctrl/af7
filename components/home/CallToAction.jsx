@@ -38,8 +38,8 @@ export default function CallToAction() {
               </Link>
             </Magnetic>
             <Magnetic>
-              <a href="tel:+923134710325" className="af7-button af7-button-light">
-                <span>+92 313 4710325</span>
+              <a href="tel:+923152785770" className="af7-button af7-button-light">
+                <span>+92 315 2785770</span>
                 
               </a>
             </Magnetic>

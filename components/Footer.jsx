@@ -50,8 +50,8 @@ export default function Footer() {
             <span className="footer-label">CONTACT</span>
 
             <div className="footer-meta-list">
-              <a href="tel:+923134710325">
-                +92 313 4710325
+              <a href="tel:+923152785770">
+                +92 315 2785770
               </a>
 
               <a
