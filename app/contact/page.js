@@ -27,8 +27,8 @@ const contactChannels = [
   {
     number: "02",
     label: "PHONE",
-    title: "+92 313 4710325",
-    href: "tel:+923134710325",
+    title: "+92 315 2785770",
+    href: "tel:+923152785770",
     action: "Call AF7",
   },
   {
@@ -177,8 +177,8 @@ export default function ContactPage() {
                       PHONE
                     </span>
 
-                    <a href="tel:+923134710325">
-                      +92 313 4710325
+                    <a href="tel:+923152785770">
+                      +92 315 2785770
                       
                     </a>
                   </div>

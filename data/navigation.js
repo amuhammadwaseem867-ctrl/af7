@@ -10,9 +10,9 @@ export const navItems = [
 ];
 
 export const contact = {
-  phone: "+92 313 4710325",
-  phoneHref: "tel:+923134710325",
-  whatsapp: "923134710325",
+  phone: "+92 315 2785770",
+  phoneHref: "tel:+923152785770",
+  whatsapp: "923152785770",
   instagram: "https://www.instagram.com/af7trims?stkn=ZmVyNscHJrY2J1",
   instagramHandle: "@af7trims",
   facebook:
@@ -24,7 +24,7 @@ export const contact = {
 
 // WhatsApp Business enquiries (AF7 Website Content, appendix).
 export const whatsapp = {
-  number: "+92 313 4710325",
+  number: "+92 315 2785770",
   hours: "9:00 AM to 6:00 PM (PKT)",
   base: `https://wa.me/${contact.whatsapp}`,
 };
