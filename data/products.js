@@ -271,22 +271,3 @@ export function getAdjacentProducts(slug) {
   };
 }
 
-// Zipper pullers, shown as their own section on the products page.
-export const pullersIntro =
-  "Pullers for #4.5 and #5 zippers, produced in a range of shapes and metal finishes. Shape, size and finish can be matched to the zipper and the garment.";
-
-const pullerList = [
-  [195, "Matt nickel"], [197, "Black"], [199, "Gunmetal"], [201, "Nickel"],
-  [203, "Gold"], [205, "Nickel"], [207, "Antique brass"], [209, "Black nickel"],
-  [211, "Gunmetal"], [213, "Nickel"], [215, "Nickel"], [217, "Nickel"],
-  [221, "Black nickel"], [223, "Nickel"], [225, "Antique brass"], [227, "Gunmetal"],
-  [229, "Gunmetal"], [231, "Gold"], [233, "Gunmetal"], [235, "Antique brass"],
-  [237, "Gold"], [239, "Nickel"], [241, "Matt nickel"], [243, "Nickel"],
-  [245, "Nickel"], [247, "Golden brass"], [249, "Gunmetal"], [251, "Antique copper"],
-];
-
-export const pullers = pullerList.map(([n, finish], index) => ({
-  code: `P·${String(index + 1).padStart(2, "0")}`,
-  finish,
-  image: `${P}/pullers/p${n}.webp`,
-}));
