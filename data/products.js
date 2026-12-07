@@ -50,7 +50,7 @@ const range = [
     images: [
       `${P}/photos/metal5-gallery-01.webp`,
       `${P}/photos/metal5-gallery-02.webp`,
-      `${P}/photos/metal5-gallery-03.webp`,
+      `${P}/photos/metal5-gallery-03-af7.webp`,
       `${P}/photos/metal5-gallery-04.webp`,
       `${P}/photos/metal5-gallery-05.webp`,
       `${P}/photos/metal5-gallery-06.webp`,
@@ -75,10 +75,10 @@ const range = [
     applications: "APPAREL · DENIM · BAGS",
     tapes: tapesFor("metal45-black-antique-brass"),
     images: [
-      `${P}/photos/metal45-black-golden-brass.webp`,
-      `${P}/photos/metal45-black-antique-copper.webp`,
-      `${P}/photos/metal45-black-antique-brass-2.webp`,
-      `${P}/photos/metal45-black-antique-brass.webp`,
+      `${P}/photos/metal45-black-golden-brass-af7.webp`,
+      `${P}/photos/metal45-black-antique-copper-af7.webp`,
+      `${P}/photos/metal45-black-antique-brass-2-af7.webp`,
+      `${P}/photos/metal45-black-antique-brass-af7.webp`,
     ],
   },
   {
@@ -97,10 +97,10 @@ const range = [
     applications: "APPAREL · BAGS · OUTERWEAR",
     tapes: tapesFor("alu5-black-silver-separating-2"),
     images: [
-      `${P}/photos/alu5-black-silver-separating-2.webp`,
+      `${P}/photos/alu5-black-silver-separating-2-af7.webp`,
       `${P}/photos/alu5-navy-silver-separating.webp`,
-      `${P}/photos/alu5-black-silver-separating.webp`,
-      `${P}/photos/alu5-black-silver-separating-3.webp`,
+      `${P}/photos/alu5-black-silver-separating-af7.webp`,
+      `${P}/photos/alu5-black-silver-separating-3-af7.webp`,
       `${P}/photos/alu5-navy-silver-separating-2.webp`,
     ],
   },
@@ -120,8 +120,8 @@ const range = [
     applications: "APPAREL · BAGS · OUTERWEAR",
     tapes: tapesFor("alu45-black-light-gold"),
     images: [
-      `${P}/photos/alu45-black-light-gold.webp`,
-      `${P}/photos/alu45-white-silver.webp`,
+      `${P}/photos/alu45-black-light-gold-af7.webp`,
+      `${P}/photos/alu45-white-silver-af7.webp`,
     ],
   },
   {
