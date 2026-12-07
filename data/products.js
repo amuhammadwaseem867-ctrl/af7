@@ -218,12 +218,11 @@ const range = [
       "Tag strings provide a practical attachment solution for hangtags, labels, and retail identification on garments and accessories. Specifications and presentation can be discussed according to the customer's product and branding requirements.",
     applications: "HANGTAGS · LABELS · RETAIL",
     images: [
-      `${P}/photos/tagstring-af7-1.webp`,
-      `${P}/photos/tagstring-af7-2.webp`,
-      `${P}/photos/tagstring-af7-3.webp`,
-      `${P}/photos/tagstring-af7-4.webp`,
-      `${P}/photos/tagstring-af7-5.webp`,
-      `${P}/photos/tagstring-af7-6.webp`,
+      `${P}/photos/tagstring-af7b-1.webp`,
+      `${P}/photos/tagstring-af7b-2.webp`,
+      `${P}/photos/tagstring-af7b-3.webp`,
+      `${P}/photos/tagstring-af7b-4.webp`,
+      `${P}/photos/tagstring-af7b-5.webp`,
     ],
   },
   {
@@ -242,9 +241,15 @@ const range = [
     applications: "CORDS · DRAWSTRINGS · APPAREL",
     images: [
       `${P}/photos/tipping-af7-1.webp`,
+      `${P}/photos/tipping-metal-af7-1.webp`,
       `${P}/photos/tipping-af7-2.webp`,
+      `${P}/photos/tipping-metal-af7-2.webp`,
       `${P}/photos/tipping-af7-3.webp`,
+      `${P}/photos/tipping-metal-af7-3.webp`,
       `${P}/photos/tipping-af7-4.webp`,
+      `${P}/photos/tipping-metal-af7-4.webp`,
+      `${P}/photos/tipping-metal-af7-5.webp`,
+      `${P}/photos/tipping-metal-af7-6.webp`,
     ],
   },
 ];
